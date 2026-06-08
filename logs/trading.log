@@ -1,0 +1,24 @@
+2026-06-08 19:33:58 | ERROR | Validation Error: Invalid symbol: 'BTC'. Symbol must be alphanumeric, uppercase, and 5-20 characters long.
+2026-06-08 19:34:06 | ERROR | Validation Error: Invalid quantity: -0.001. Quantity must be greater than 0.
+2026-06-08 19:34:15 | ERROR | Validation Error: Price is required for LIMIT orders.
+2026-06-08 19:34:23 | ERROR | Configuration Error: BINANCE_API_KEY or BINANCE_SECRET_KEY is missing in the environment or .env file.
+2026-06-08 19:37:42 | ERROR | API Error: Binance API rejected authentication/request: API-key format invalid. (Code: -2014)
+2026-06-08 20:05:08 | ERROR | API Error: Binance API rejected authentication/request: Timestamp for this request is outside of the recvWindow. (Code: -1021)
+2026-06-08 20:06:03 | INFO | Synchronized time offset: 107893 ms
+2026-06-08 20:06:03 | INFO | Request Sent: {"symbol": "BTCUSDT", "side": "BUY", "type": "MARKET", "quantity": 0.001}
+2026-06-08 20:06:03 | INFO | Response Received: {"orderId": 14504174220, "symbol": "BTCUSDT", "status": "NEW", "clientOrderId": "x-Cb7ytekJ1a82410b66b79d1f7f5594", "price": "0.00", "origQty": "0.0010", "executedQty": "0.0000", "cumQty": "0.0000", "timeInForce": "GTC", "type": "MARKET", "reduceOnly": false, "closePosition": false, "side": "BUY", "positionSide": "BOTH", "stopPrice": "0.00", "workingType": "CONTRACT_PRICE", "priceProtect": false, "origType": "MARKET", "priceMatch": "NONE", "selfTradePreventionMode": "EXPIRE_MAKER", "goodTillDate": 0, "updateTime": 1780929471608}
+2026-06-08 20:06:13 | INFO | Synchronized time offset: 107900 ms
+2026-06-08 20:06:13 | INFO | Request Sent: {"symbol": "BTCUSDT", "side": "BUY", "type": "LIMIT", "quantity": 0.001, "price": 60000.0, "timeInForce": "GTC"}
+2026-06-08 20:06:13 | INFO | Response Received: {"orderId": 14504180424, "symbol": "BTCUSDT", "status": "NEW", "clientOrderId": "x-Cb7ytekJ9cb00f19f7d19ec4b13c57", "price": "60000.00", "origQty": "0.0010", "executedQty": "0.0000", "cumQty": "0.0000", "timeInForce": "GTC", "type": "LIMIT", "reduceOnly": false, "closePosition": false, "side": "BUY", "positionSide": "BOTH", "stopPrice": "0.00", "workingType": "CONTRACT_PRICE", "priceProtect": false, "origType": "LIMIT", "priceMatch": "NONE", "selfTradePreventionMode": "EXPIRE_MAKER", "goodTillDate": 0, "updateTime": 1780929481699}
+2026-06-08 20:07:30 | INFO | Synchronized time offset: 107890 ms
+2026-06-08 20:07:30 | INFO | Request Sent: {"symbol": "BTCUSDT", "side": "BUY", "type": "STOP", "quantity": 0.001, "price": 48950.0, "stopPrice": 49000.0, "timeInForce": "GTC"}
+2026-06-08 20:07:30 | ERROR | API Error: Order's notional must be no smaller than 50 (unless you choose reduce only). (Code: -4164)
+2026-06-08 20:08:39 | INFO | Synchronized time offset: 107889 ms
+2026-06-08 20:08:39 | INFO | Request Sent: {"symbol": "BTCUSDT", "side": "BUY", "type": "STOP", "quantity": 0.002, "price": 48950.0, "stopPrice": 49000.0, "timeInForce": "GTC"}
+2026-06-08 20:08:40 | ERROR | API Error: Order would immediately trigger. (Code: -2021)
+2026-06-08 20:08:52 | INFO | Synchronized time offset: 107889 ms
+2026-06-08 20:08:52 | INFO | Request Sent: {"symbol": "BTCUSDT", "side": "BUY", "type": "STOP", "quantity": 0.001, "price": 64950.0, "stopPrice": 65000.0, "timeInForce": "GTC"}
+2026-06-08 20:08:52 | INFO | Response Received: {"algoId": 1000000099430726, "clientAlgoId": "x-Cb7ytekJ85eeca3287dd94b69bf335", "algoType": "CONDITIONAL", "orderType": "STOP", "symbol": "BTCUSDT", "side": "BUY", "positionSide": "BOTH", "timeInForce": "GTC", "quantity": "0.0010", "algoStatus": "NEW", "triggerPrice": "65000.00", "price": "64950.00", "icebergQuantity": null, "selfTradePreventionMode": "EXPIRE_MAKER", "workingType": "CONTRACT_PRICE", "priceMatch": "NONE", "closePosition": false, "priceProtect": false, "reduceOnly": false, "createTime": 1780929640703, "updateTime": 1780929640705, "triggerTime": 0, "goodTillDate": 0}
+2026-06-08 20:09:26 | INFO | Synchronized time offset: 107893 ms
+2026-06-08 20:09:26 | INFO | Request Sent: {"symbol": "BTCUSDT", "side": "BUY", "type": "STOP", "quantity": 0.001, "price": 64950.0, "stopPrice": 65000.0, "timeInForce": "GTC"}
+2026-06-08 20:09:26 | INFO | Response Received: {"algoId": 1000000099431042, "clientAlgoId": "x-Cb7ytekJ24ef7101dee2271bda3d78", "algoType": "CONDITIONAL", "orderType": "STOP", "symbol": "BTCUSDT", "side": "BUY", "positionSide": "BOTH", "timeInForce": "GTC", "quantity": "0.0010", "algoStatus": "NEW", "triggerPrice": "65000.00", "price": "64950.00", "icebergQuantity": null, "selfTradePreventionMode": "EXPIRE_MAKER", "workingType": "CONTRACT_PRICE", "priceMatch": "NONE", "closePosition": false, "priceProtect": false, "reduceOnly": false, "createTime": 1780929674388, "updateTime": 1780929674392, "triggerTime": 0, "goodTillDate": 0}
